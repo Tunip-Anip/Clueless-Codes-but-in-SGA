@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.ico" />
+
+
+    <title>Clueless Codes</title>
+
+    <!-- The website stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- The website JavaScript file -->
+    <script src="script.js" defer></script>
+  </head>
+  <link
+    rel="icon"
+    href=""
+    type="image/x-icon"
+  />
+  <style>
+body {
+    background-image: url("Podium.png");
+    height: 100%;
+    width: auto;
+    background-size: cover;
+    margin: 0;
+    background-repeat: no-repeat;
+    
+}
+</style>
+<script>let sym = sessionStorage.getItem("symb");</script>
+  <body onload="changeSymbol(sym)" >
+    <img id="changesymbol" class="csymbol" src="CodexFreeze.png" alt=""
+     style="height: auto; width: 30vw">
+    <p id="Ttl" class="Ttl" onload="changeSymbol(sym)" >Try Again</p>
+    <p id="Info" class="Info" onload="changeSymbol(sym)" >Try closing this window then reopening your desired item!</p>
+    <p id="Date" class="Date" onload="changeSymbol(sym)" >Error</p>
+    <p id="Area" class="Area" onload="changeSymbol(sym)" >404</p>
+    <p id="Group" class="Group" onload="changeSymbol(sym)" >Error</p>
+  </body>
+</html>

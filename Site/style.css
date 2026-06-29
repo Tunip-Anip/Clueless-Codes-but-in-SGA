@@ -1,0 +1,391 @@
+body {
+  background: #e25555;
+}
+
+.Title_Card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-130%, -100%);
+  font-size: 8vw;
+  font-family: customFont;
+  font-weight: bolder;
+  
+}
+
+.CodexBtnGroup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-15%, -38%);
+  background-color: transparent; 
+  border-color: transparent;
+  color:transparent;
+}
+
+.Menu {
+  position: fixed; 
+  background-color: transparent; 
+  border-color: transparent;
+  color:transparent;
+}
+
+.csymbol {
+  position: fixed; 
+  background-color: transparent; 
+  border-color: transparent;
+  color:transparent;
+  transform: translate(35%, 6%);
+}
+
+.Info{
+  font-family: customFont;
+  font-size: 2.07vw;
+  position:fixed;
+  top: 13%;
+  left: 55%;
+  text-align: left;
+  margin-right: 44px;
+  text-shadow: 3px 3px rgb(114, 76, 0);
+  color: aliceblue;
+}
+
+
+.Ttl{
+  font-family: customFont;
+  font-size: 6vw;
+  position:fixed;
+  top: -8.5%;
+  left: 55%;
+  text-align: left;
+  margin-right: 44px;
+  text-shadow: 3px 3px rgb(114, 76, 0);
+  color: aliceblue;
+}
+
+
+.Date{
+  font-family: customFont;
+  font-size: 1.8vw;
+  position:fixed;
+  left: 21.2%;
+  bottom: 12%;
+  text-shadow: 3px 3px rgb(114, 76, 0);
+  color: aliceblue;
+  margin-right: 700px;
+}
+
+.Area{
+  font-family: customFont;
+  font-size: 1.8vw;
+  position:fixed;
+  left: 21.2%;
+  bottom: 9%;
+  text-shadow: 3px 3px rgb(114, 76, 0);
+  color: aliceblue;
+}
+
+.Group{
+  font-family: customFont;
+  font-size: 1.8vw;
+  position:fixed;
+  left: 21.2%;
+  bottom: 6%;
+  text-shadow: 3px 3px rgb(114, 76, 0);
+  color: aliceblue;
+}
+
+@font-face {
+  font-family: customfont;
+  src: url(CustomFont.ttf);
+}
+
+.inv {
+  
+  background-color: transparent; 
+  border-color: transparent;
+  color:transparent;
+  translate: 386% 200% ;
+  position: absolute;
+}
+
+#HS{
+  
+  left: 20.4vw;
+  top: 33.9vw;
+}
+
+#GR{
+  
+  left: 13.2vw;
+  top: 34.4vw;
+}
+
+#Fib{
+  
+  left: 5.5vw;
+  top: 33.6vw;
+}
+
+#Pent{
+  
+  left: -2vw;
+  top: 34.1vw;
+  
+}
+.subt{
+  position: absolute;
+  text-align: center;
+  top: 30vw;
+  left: 50vw;
+  transform: translate(-50%, -350%);
+  font-size: 2vw;
+  font-family:customFont;
+  font-weight: thin;
+}
+
+.Task{
+  position: absolute;
+    background-color: transparent; 
+  border-color: transparent;
+  color:transparent;
+  left: 77.9vw;
+  top: 42.8vw;
+  
+  margin: 0;
+}
+
+.Crypt{  position: absolute;
+  left: 30vw;
+  right: 24vw;
+  transform: translate(-1vw, 1vw);  
+  font-size: 5vw;
+  font-family:customFont;
+  text-shadow: 3px 3px rgba(129, 69, 13, 0.344);
+  font-weight: bold;}
+
+
+#answer{  position: absolute;
+  top: 24.3vw;
+  left: 16.7vw;
+  width: 76vw;
+  overflow-wrap: anywhere;
+  height: 44%;
+  resize:none;
+  text-align: center;
+  text-overflow: inherit;
+
+  font-size: 10vw;
+  font-family:customFont;
+  background: transparent;
+  border: transparent;
+  color: rgba(0, 0, 0, 0.489);
+  text-shadow: 1px 1px rgba(0, 0, 0, 0.344);
+  border-color: transparent;
+  font-weight: thin;}
+
+  .arrowd{
+  position: absolute;
+  top: 40%;
+  background-color: transparent;
+  border: transparent;
+  left: 0%;
+  }
+
+ .arrowb{
+  position: absolute;
+  top: 40%;
+  background-color: transparent;
+  border: transparent;
+  right: 15%;
+  scale: -100%
+  
+  
+  
+  }
+
+  .NoteP{
+  position: absolute;
+  background-color: transparent; 
+  border-color: transparent;
+  color:red;
+  left: 83vw;
+  top: 8.6vw;
+  
+  margin: 0;
+  }
+
+
+  .Note{
+
+  position: absolute;
+  width: 76.6%;
+  overflow-wrap: anywhere;
+  height: 50%;
+  resize:none;
+  text-overflow: inherit;
+  transform: translate(3vw, 7vw);  
+  font-size: 8vw;
+  font-family:customFont;
+  background: transparent;
+  border: transparent;
+  color: rgba(0, 0, 0, 0.489);
+  text-shadow: 1px 1px rgba(0, 0, 0, 0.344);
+  border-color: transparent;
+  font-weight: bold;
+
+  }
+
+  .tooltip{
+  position: absolute;
+  overflow-wrap: anywhere;
+  resize:none;
+  text-overflow: inherit;
+  transform: translate(12vw, 11vw);  
+  font-size: 40px;
+  font-family:customFont;
+  background: transparent;
+  border: transparent;
+  color: rgba(0, 0, 0, 0.489);
+  text-shadow: 1px 1px rgba(0, 0, 0, 0.344);
+  border-color: transparent;
+  font-weight: bold;
+  
+  }
+
+  .Nanswer{
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 90%;
+  overflowwrap: anywhere;
+  height: 65%;
+  resize:none;
+  text-overflow: inherit;
+  transform: translate(-45vw, -9vw);  
+  font-size: 4vw;
+  font-family:customFont;
+  background: transparent;
+  border: transparent;
+  color: rgba(0, 0, 0, 0.489);
+  text-shadow: 1px 1px rgba(0, 0, 0, 0.344);
+  border-color: transparent;
+  font-weight: thin;
+  }
+
+  .sticky1{
+    position: absolute;
+    top: 60%;
+    background-color: transparent;
+    border: transparent;
+    right: 15%;
+  }
+   .sticky2{
+    position: absolute;
+    top: 7%;
+    background-color: transparent;
+    border: transparent;
+    left: 10%;
+  }
+
+  .book{
+    position: absolute;
+    top: 19.6%;
+    transform:translate(3vw, 0vw);
+    background-color: transparent;
+    border: transparent;
+    left: 10%;
+  }
+
+  .shine1{
+  position: absolute;
+  background-color: transparent; 
+  border-color: transparent;
+  color:transparent;
+  left: 83.5vw;
+  top: 3.5vw;
+  margin: 0;
+  }
+
+  #CORRECT{
+    top: -8vw;
+    font-size: 14vw;
+  }
+
+  .ans{
+    resize: none;
+    overflow: hidden;
+    transform: translate(25vw,30vw);
+    font-size: 5vw;
+    font-family:customFont;
+    background: transparent;
+    border: transparent;
+    color: rgba(0, 0, 0, 0.489);
+    text-shadow: 1px 1px rgb(0, 0, 0);
+    border-color: transparent;
+    font-weight: thin;
+  }
+
+  body{
+        overflow: hidden;
+  }
+
+  .check{
+    position: absolute;
+    text-align: center;
+    top: 50vw;
+    left: 50vw;
+    transform: translate(-50%, -30vw);
+    font-size: 3vw;
+    font-family:customFont;
+    font-weight: thin;
+  }
+
+  .checks{
+    position: absolute;
+    background-color: transparent; 
+    border-color: transparent;
+    color:transparent;
+    left: 45vw;
+    top: 30vw;
+    margin: 0;
+  }
+
+  .terms{
+      position: absolute;
+  top: 30vw;
+  left: -1vw;
+  width: 20vw;
+  overflowwrap: anywhere;
+  height: 65%;
+  resize:none;
+  text-overflow: inherit;
+ 
+  font-size: 4vw;
+  font-family:customFont;
+  background: transparent;
+  border: transparent;
+  color: rgb(0, 0, 0);
+  text-shadow: 1px 1px rgba(0, 0, 0, 0.344);
+  border-color: transparent;
+  font-weight: thin;
+  }
+
+  .terms:hover{
+    transition-duration: 400ms;
+    transition-timing-function: cubic-bezier(0.6, 0.04, 0.98, 0.335);
+          transform: scale(1.2)
+  }
+
+  .Terms{
+
+ 
+  font-size: 3vw;
+  font-family:customFont;
+  background: transparent;
+  border: transparent;
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 1px rgba(0, 0, 0, 0.344);
+  border-color: transparent;
+  font-weight: thin;
+  }

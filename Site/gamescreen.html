@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.ico" />
+
+
+    <title>Clueless Codes</title>
+
+    <!-- The website stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- The website JavaScript file -->
+    <script src="script.js" defer></script>
+  </head>
+  <link
+    rel="icon"
+    href=""
+    type="image/x-icon"
+  />
+
+
+<div>
+  <style>
+    body {
+      background-image: url("GS1.gif");
+      background-size: auto 1080px;
+      margin: 0;
+      background-repeat: no-repeat;
+      background-color: black;
+    }
+</style>
+</div>
+
+  <body>
+
+
+      <style>
+
+        #Pent:hover{
+          transition-duration: 400ms;
+          transform: scale(1.2)
+        }
+        #Fib:hover{
+          transition-duration: 400ms;
+          transform: scale(1.2)
+        }
+        #GR:hover{
+          transition-duration: 400ms;
+          transform: scale(1.2)
+        }
+        #HS:hover{
+          transition-duration: 400ms;
+          transform: scale(1.2)
+        }
+        .arrowd:hover{
+          transition-duration: 400ms;
+          transform: scale(1.2)
+        }
+        .Task:hover{
+          transition-duration: 400ms;
+          transform: scale(1.01)
+        }
+        .NoteP:hover{
+          transition-duration: 400ms;
+          transform: scale(1.01)
+        }
+      </style>
+
+    <div class ="Menu" >
+      <img src="MenuInventory.png" alt="">
+    </div>
+
+    <button class="arrowd" onclick="fixA()">
+    <script>
+      function fixA(){
+        document.location.href = pages[1];
+      console.log("hi")
+      document.body.style.backgroundImage= url("GS1togs2.gif");
+      }
+    </script> 
+    <img alt="" src="Arrow.png" 
+    style="height: auto; width: 7vw" /> 
+    </button>
+    
+    <div class="invent" >
+
+      
+  
+    </button>
+    <button class="inv" id="Pent" onclick="fixerupP()">
+      
+      <script>
+      function fixerupP(){
+      sessionStorage.clear("symb")
+      sessionStorage.setItem("symb", "Pentacle")
+      newPopup('podium.html');
+      sessionStorage.clear("symb")
+
+      }
+      </script>
+         <img alt="" src="Pentacle.png" 
+        style="height: auto; width: 7vw" />
+    </button>
+
+    <button class="inv" id="Fib" onclick="fixerupF()">
+      <script>
+      
+      function fixerupF(){
+      sessionStorage.clear("symb")
+      sessionStorage.setItem("symb", "Fib");
+      newPopup('podium.html')
+      sessionStorage.clear("symb")
+      
+
+    }
+      </script>
+         <img alt="" src="Fib.png" 
+        style="height: auto; width: 7vw" />
+
+    </button>
+
+    <button class="inv" id="GR" onclick="fixerupG()">
+      <script>
+      
+      function fixerupG(){
+      sessionStorage.clear("symb")
+      sessionStorage.setItem("symb", "GR");
+      newPopup('podium.html')
+      sessionStorage.clear("symb")
+      
+
+    }
+      </script>
+         <img alt="" src="gRatio.png" 
+        style="height: auto; width: 7vw" />
+
+    </button>
+
+    <button class="inv" id="HS" onclick="fixerupS()">
+      <script>
+      
+      function fixerupS(){
+      sessionStorage.clear("symb")
+      sessionStorage.setItem("symb", "HS");
+      newPopup('podium.html')
+      sessionStorage.clear("symb")
+      
+
+    }
+      </script>
+         <img alt="" src="Hindus.png" 
+        style="height: auto; width: 7vw" />
+
+    </button>
+  
+
+     <button class="Task" id="Task" onclick="TaskF()">
+      <script>
+      
+      function TaskF(){
+      
+      newPopup('quiz.html')
+      
+      
+
+    }
+      </script>
+         <img alt="" src="MenuTask.png" 
+        style="height: auto; width: auto" />
+
+    </button>
+
+    
+
+    
+    <button class="NoteP" onclick="TaskN()">
+
+      <script>
+      function TaskN(){
+      newPopupP('Notes.html')
+      }
+      </script>
+      
+      <img alt="" src="MenuNote.png" 
+        style="height: auto; width: auto"/>
+
+    </button>
+  
+
+  <button class="sticky1"onclick="fixerup1()">
+      
+      <script>
+      function fixerup1(){
+      newPopup('StickySc.html');
+
+      }
+      </script>
+         <img alt="" src="sticky.png" 
+        style="height: auto; width: 3vw" />
+    </button>
+<button class="terms"onclick="termsf()">
+      
+      <script>
+      function termsf(){
+      newPopup('terms.html');
+
+      }
+      </script>
+         <p>Terms and Conditions</p>
+    </button>
+
+    </div>
+
+  </body>
+</html>
