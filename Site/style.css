@@ -96,10 +96,10 @@ body {
 }
 
 @font-face {
-  font-family: customfont;
-  src: url(CustomFont.ttf);
+  font-family: customFont;
+  src: url(StandardGalacticAlphabet-Regular.ttf);
+  
 }
-
 .inv {
   
   background-color: transparent; 
